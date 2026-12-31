@@ -1,0 +1,53 @@
+{
+ "key": "leeuwarden",
+ "brand": "Lachgas Leeuwarden",
+ "host": "lachgasleeuwarden.nl",
+ "site": "https://lachgasleeuwarden.nl",
+ "word": "Leeuwarden",
+ "wa": "31684029780",
+ "wa_display": "+31 6 84029780",
+ "mail": "info@lachgasleeuwarden.nl",
+ "keyword": "lachgas leeuwarden",
+ "alt_names": [
+  "lachgasleeuwarden.nl"
+ ],
+ "home_title": "Lachgas Leeuwarden | Lachgas bestellen, bezorgd via WhatsApp",
+ "html_lang": "nl",
+ "hl": "nl",
+ "lang": "nl-NL",
+ "locale": "nl_NL",
+ "country": "NL",
+ "payment": "Contant, Tikkie",
+ "pay_short": "Contant of Tikkie bij levering",
+ "same_as": [],
+ "extra_service": [],
+ "family": "prov",
+ "domain": "https://lachgasleeuwarden.nl",
+ "area_dirs": [
+  "lachgas-bezorgen"
+ ],
+ "city": "Leeuwarden",
+ "region": "Friesland",
+ "region_long": "heel Leeuwarden en omgeving",
+ "area": "Leeuwarden en omgeving",
+ "area_long": "heel Leeuwarden en omgeving",
+ "geo_region": "NL-FR",
+ "place": "Leeuwarden",
+ "geo": [
+  53.201,
+  5.799
+ ],
+ "theme": "#1c1917",
+ "accent": "#b4350f",
+ "og": "/assets/og-lachgas-leeuwarden.png",
+ "logo": "/assets/icon-512.png",
+ "apple": "/assets/apple-touch-icon.png",
+ "og_alt": "Lachgas Leeuwarden: lachgas bestellen in heel Leeuwarden en omgeving, bezorgd via WhatsApp",
+ "today": "2026-12-28",
+ "month_nl": "december 2026",
+ "indexnow": "9bb40c0d92bb590bd9dc2e5969ed9d5c",
+ "menu_note": "In Leeuwarden en de dorpen eromheen meestal binnen 15 tot 25 minuten",
+ "legal_slug": "is-lachgas-legaal-in-nederland",
+ "all_places_label": "Alle wijken en plaatsen rond Leeuwarden",
+ "coverage_label": "Leeuwarden en omgeving"
+}
